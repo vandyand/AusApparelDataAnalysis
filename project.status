@@ -1,0 +1,93 @@
+Project: AAL Q4 2020 Sales Analysis
+Owner: Data Science (AAL S&M)
+
+=== High-Level Goal ===
+Provide state-wise and group-wise sales insights for Q4 2020 in Australia, including time-of-day patterns, and generate a clear, reproducible notebook report with visuals and recommendations.
+
+=== Phase 0 – Setup & Context ===
+- [x] Understand business problem from `project.info`
+- [x] Inspect raw CSV structure
+- [ ] Create Python environment & install dependencies
+- [ ] Verify notebook can run end-to-end without errors
+
+=== Phase 1 – Data Wrangling & EDA ===
+- [ ] Load data
+  - [ ] Read CSV into Pandas DataFrame
+  - [ ] Inspect dtypes, head, tail, and basic info
+  - [ ] Parse dates into proper `datetime` type
+- [ ] Quality checks
+  - [ ] Check for missing values using `isna()`/`notna()`
+  - [ ] Check for obvious incorrect entries (e.g., negative units/sales, impossible dates)
+  - [ ] Check for duplicates and data consistency (per Date/Time/State/Group)
+- [ ] Missing/incorrect data treatment
+  - [ ] Decide, justify, and implement strategy (drop vs fill) for each issue type
+  - [ ] Document rationale in notebook markdown
+- [ ] Feature engineering
+  - [ ] Derive `Week`, `Month`, `Quarter`, and possibly `DayOfWeek`
+  - [ ] Create categorical ordering for `Time` of day (Morning < Afternoon < Evening)
+- [ ] Normalization / standardization
+  - [ ] Choose normalization approach for numeric variables (prefer Min-Max or similar)
+  - [ ] Apply normalization to `Unit` and `Sales` where appropriate
+  - [ ] Present before/after summary and discuss impact
+- [ ] GroupBy exploration
+  - [ ] Explore `groupby` for State, Group, Time-of-day, and Date
+  - [ ] Evaluate `groupby` for chunking vs merging logic
+  - [ ] Provide recommendation and brief written explanation
+
+=== Phase 2 – Data Analysis ===
+- [ ] Descriptive statistics
+  - [ ] Compute mean, median, mode, std, min, max for `Unit` and `Sales` (overall)
+  - [ ] Compute descriptive stats by State
+  - [ ] Compute descriptive stats by Group (Kids, Women, Men, Seniors)
+- [ ] Sales performance comparisons
+  - [ ] Identify state(s) with highest total sales
+  - [ ] Identify state(s) with lowest total sales
+  - [ ] Identify best- and worst-performing Group overall
+  - [ ] Identify best- and worst-performing Group within each State
+- [ ] Time-based analysis
+  - [ ] Aggregate to daily, weekly, monthly, and quarterly levels
+  - [ ] Analyze time-of-day patterns (Morning/Afternoon/Evening)
+- [ ] Reporting tables
+  - [ ] Build summary tables for management (state x group x sales, etc.)
+  - [ ] Tag low-performing states/groups for program recommendations
+
+=== Phase 3 – Visualization & Dashboarding ===
+- [ ] Library selection
+  - [ ] Choose visualization stack (Seaborn + Matplotlib)
+  - [ ] Document rationale for choice
+- [ ] Core views
+  - [ ] State-wise sales by Group (bar plots / heatmaps)
+  - [ ] Group-wise sales across States (bar plots / heatmaps)
+  - [ ] Time-of-day sales analysis (line/area/box/violin as appropriate)
+- [ ] Time-horizon charts
+  - [ ] Daily trend charts
+  - [ ] Weekly aggregated charts
+  - [ ] Monthly aggregated charts
+  - [ ] Quarterly overview chart
+- [ ] Statistical visuals
+  - [ ] Box plot(s) for descriptive statistics (Units and Sales)
+  - [ ] Distribution plots (Seaborn dist/ECDF/hist) for key variables
+- [ ] Dashboard layout
+  - [ ] Organize plots logically in notebook sections
+  - [ ] Ensure labels, legends, and annotations are executive-friendly
+
+=== Phase 4 – Final Report & Recommendations ===
+- [ ] Narrative report in Jupyter Notebook
+  - [ ] Use Markdown to explain questions, methods, and findings
+  - [ ] Integrate key charts and tables inline with commentary
+  - [ ] Explicitly answer: which states generate highest revenue?
+  - [ ] Explicitly answer: which states need programs and why?
+- [ ] Recommendations
+  - [ ] Propose targeted S&M programs for low-performing states/groups
+  - [ ] Highlight time-of-day strategies (peak vs off-peak)
+  - [ ] Summarize risks, assumptions, and data limitations
+- [ ] Rubric alignment check
+  - [ ] Verify coverage of Data wrangling criteria
+  - [ ] Verify coverage of Data analysis criteria
+  - [ ] Verify coverage of Data visualization criteria
+  - [ ] Verify coverage of Report generation criteria
+
+=== Phase 5 – Polish & Handoff ===
+- [ ] Run all notebook cells cleanly (top to bottom)
+- [ ] Ensure reproducibility (paths, seeds, environment notes)
+- [ ] Update this `project.status` with final completion marks
